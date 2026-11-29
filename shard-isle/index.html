@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Shard Isle — Windows</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #f4f1ea;
+      color: #1c1917;
+      margin: 0;
+      padding: 24px 16px;
+      display: flex;
+      justify-content: center;
+    }
+    main {
+      width: 100%;
+      max-width: 440px;
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    }
+    h1 { margin: 0 0 4px; font-size: 22px; }
+    .ver { color: #57534e; margin: 0 0 20px; font-size: 14px; }
+    .btn {
+      display: block;
+      text-align: center;
+      background: #1c1917;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 17px;
+      padding: 16px 20px;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+    .btn:active { opacity: 0.85; }
+    .btn-secondary {
+      background: #f4f1ea;
+      color: #1c1917;
+      border: 1px solid #d6d3d1;
+      font-size: 15px;
+      font-weight: 600;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+    }
+    h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.05em; color: #57534e; margin: 0 0 8px; }
+    ul { margin: 0; padding-left: 18px; line-height: 1.5; font-size: 15px; }
+    li { margin-bottom: 6px; }
+    .note { margin-top: 16px; font-size: 13px; color: #57534e; line-height: 1.45; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Shard Isle</h1>
+    <p class="ver">Windows · Phase 0 + Editor v5.4 (test fixes, ccf9531) · 29.4 MB</p>
+    <a class="btn" href="./ShardIsle-fixes.zip" download="ShardIsle-fixes.zip">Download Test Build (29.4 MB)</a>
+    <a class="btn btn-secondary" href="./ShardIsle-main.zip" download="ShardIsle-main.zip">Download Original Build — main (0d22a10 · 29.3 MB)</a>
+    <h2>What's new in the test build</h2>
+    <ul>
+      <li><strong>Multiplayer player sync fixed:</strong> Named and properly authorized <code>MultiplayerSynchronizer</code> so movement, facing, and actions actually replicate over ENet.</li>
+      <li><strong>Remote swing animation:</strong> Other players now animate through all 3 attack body poses in sync with their sword.</li>
+      <li><strong>Hurt freeze safety:</strong> Keeps the 67 ms hurt freeze in solo play without stalling multiplayer hosts, and always restores normal speed if exiting mid-freeze.</li>
+      <li><strong>Edited map &amp; late-join sync:</strong> Joining players now receive the host's edited map, custom creatures, and ground wood pickups already on the island.</li>
+      <li><strong>Combat &amp; RPC cleanup:</strong> Fatal hits trigger death immediately (disabling the swing hitbox) and server RPCs now validate sender authority.</li>
+    </ul>
+    <p class="note">Extract both <code>ShardIsle.exe</code> and <code>ShardIsle.pck</code> into the same folder before running. Unsigned, so Windows SmartScreen may ask you to click <em>More info</em> → <em>Run anyway</em>. Your saved maps and palette carry over automatically.</p>
+  </main>
+</body>
+</html>
