@@ -2,12 +2,61 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <meta http-equiv="refresh" content="0; url=https://github.com/aufek/dialog-box-studio/releases">
-  <title>Dialog Box Studio Releases</title>
-  <script>window.location.replace("https://github.com/aufek/dialog-box-studio/releases");</script>
+  <title>Dialog Box Studio — Android</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #f4f1ea;
+      color: #1c1917;
+      margin: 0;
+      padding: 24px 16px;
+      display: flex;
+      justify-content: center;
+    }
+    main {
+      width: 100%;
+      max-width: 440px;
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    }
+    h1 { margin: 0 0 4px; font-size: 22px; }
+    .ver { color: #57534e; margin: 0 0 20px; font-size: 14px; }
+    .btn {
+      display: block;
+      text-align: center;
+      background: #1c1917;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 17px;
+      padding: 16px 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+    .btn:active { opacity: 0.85; }
+    h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.05em; color: #57534e; margin: 0 0 8px; }
+    ul { margin: 0; padding-left: 18px; line-height: 1.5; font-size: 15px; }
+    li { margin-bottom: 6px; }
+    .note { margin-top: 16px; font-size: 13px; color: #57534e; }
+  </style>
 </head>
 <body>
-  <p>Redirecting to <a href="https://github.com/aufek/dialog-box-studio/releases">Dialog Box Studio Releases</a>…</p>
+  <main>
+    <h1>Dialog Box Studio</h1>
+    <p class="ver">Android v0.8 (build 207) · 7.6 MB</p>
+    <a class="btn" href="./DialogBoxStudio-v0.8.apk" download="DialogBoxStudio-v0.8.apk">Download APK (v0.8)</a>
+    <h2>What's new in v0.8</h2>
+    <ul>
+      <li><strong>Overall scale (box + text):</strong> Moved to the top of Box geometry and keeps the box anchored in place.</li>
+      <li><strong>Speaker nameplates:</strong> Tab box above, Inside header, or Under portrait (with alignment &amp; offsets).</li>
+      <li><strong>Keep speed audio fix:</strong> Phase-aligned WSOLA replaces distorted overlap-add and preserves normal Animalese speed.</li>
+      <li><strong>Performance &amp; sync:</strong> Faster MP4 exports, instant visual edits, and synced preview + <code>[p]</code> pause audio.</li>
+    </ul>
+    <p class="note">Signed with the same keystore as v0.4–v0.7 — installs directly over your previous build.</p>
+  </main>
 </body>
 </html>
