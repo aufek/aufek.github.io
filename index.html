@@ -34,7 +34,8 @@
     margin: 0.6em 0 0; font-size: 1em; line-height: 1.15;
     font-weight: 900; letter-spacing: 0.15em; padding-left: 0.15em; text-transform: uppercase;
   }
-  .card .x { display: block; margin: 0.6em auto 0; width: 1.1em; height: 1.1em; color: #000; }
+  .card .links { display: flex; justify-content: center; gap: 0.8em; margin-top: 0.6em; }
+  .card .x { display: block; width: 1.1em; height: 1.1em; color: #000; }
   .card .x svg { width: 100%; height: 100%; fill: currentColor; display: block; }
   .card .x:hover { opacity: 0.6; }
 </style>
@@ -43,7 +44,7 @@
   <div class="card">
     <img src="pig-trim.png" alt="aufek pig">
     <p>Coming soon</p>
-    <a class="x" href="https://x.com/aufek" aria-label="aufek on X" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+    <div class="links"><a class="x" href="https://x.com/aufek" aria-label="aufek on X" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a class="x" href="mailto:aufekaufek@gmail.com" aria-label="Email aufek"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20v16H2V4zm2 2v.5l8 5 8-5V6H4zm16 2.86-8 5-8-5V18h16V8.86z"/></svg></a></div>
   </div>
 </body>
 </html>
